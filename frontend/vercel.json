@@ -1,0 +1,9 @@
+{
+    "routes": [
+        { "src": "/assets/(.*)", "dest": "/assets/$1" },
+        { "src": "/login", "dest": "/login.html" },
+        { "src": "/register", "dest": "/register.html" },
+        { "src": "/dashboard", "dest": "/dashboard.html" },
+        { "src": "/(.*)", "dest": "/index.html" }
+    ]
+}

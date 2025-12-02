@@ -1,0 +1,194 @@
+&lt;!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Karyam</title>
+    <link rel="stylesheet" href="/frontend/assets/css/common.css">
+    <link rel="stylesheet" href="/frontend/assets/css/register.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/images/logo.png" alt="Karyam Logo">
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="job-list.html">Find Jobs</a></li>
+                    <li><a href="#">Find Talent</a></li>
+                    <li><a href="#">How it Works</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline">Log In</a>
+                <a href="register.html" class="btn btn-primary active">Sign Up</a>
+            </div>
+            <button class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="register-section">
+        <div class="container">
+            <div class="register-container">
+                <div class="register-header">
+                    <h1>Create an Account</h1>
+                    <p>Join Karyam and start your freelancing journey</p>
+                </div>
+                
+                <form id="register-form" class="register-form">
+                    <div class="user-type-selection">
+                        <h3>I want to:</h3>
+                        <div class="user-type-options">
+                            <div class="user-type-option">
+                                <input type="radio" id="client" name="user_type" value="client" checked>
+                                <label for="client">
+                                    <i class="fas fa-briefcase"></i>
+                                    <span>Hire for a Project</span>
+                                    <p>I'm looking to hire a skilled freelancer for a project</p>
+                                </label>
+                            </div>
+                            <div class="user-type-option">
+                                <input type="radio" id="freelancer" name="user_type" value="freelancer">
+                                <label for="freelancer">
+                                    <i class="fas fa-laptop-code"></i>
+                                    <span>Work as a Freelancer</span>
+                                    <p>I'm looking for freelance work to utilize my skills</p>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="first_name">First Name</label>
+                            <input type="text" id="first_name" name="first_name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="last_name">Last Name</label>
+                            <input type="text" id="last_name" name="last_name" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <div class="password-input">
+                            <input type="password" id="password" name="password" required>
+                            <button type="button" class="toggle-password">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                        <div class="password-strength">
+                            <div class="strength-meter">
+                                <div class="strength-meter-fill" data-strength="0"></div>
+                            </div>
+                            <div class="strength-text">Password strength: <span>Weak</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password2">Confirm Password</label>
+                        <div class="password-input">
+                            <input type="password" id="password2" name="password2" required>
+                            <button type="button" class="toggle-password">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group terms">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+                    
+                    <div class="register-divider">
+                        <span>OR</span>
+                    </div>
+                    
+                    <div class="social-register">
+                        <button type="button" class="btn btn-google">
+                            <i class="fab fa-google"></i> Continue with Google
+                        </button>
+                        <button type="button" class="btn btn-facebook">
+                            <i class="fab fa-facebook-f"></i> Continue with Facebook
+                        </button>
+                    </div>
+                </form>
+                
+                <div class="register-footer">
+                    <p>Already have an account? <a href="login.html">Log In</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <img src="assets/images/logo.png" alt="Karyam Logo" class="footer-logo">
+                    <p>Karyam is a leading freelancing platform connecting businesses with talented freelancers from around the world.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>For Clients</h3>
+                    <ul>
+                        <li><a href="#">How to Hire</a></li>
+                        <li><a href="#">Talent Marketplace</a></li>
+                        <li><a href="#">Payment Protection</a></li>
+                        <li><a href="#">Karyam Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>For Freelancers</h3>
+                    <ul>
+                        <li><a href="#">How to Find Work</a></li>
+                        <li><a href="#">Create Profile</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Success Stories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Help & Support</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Affiliate Program</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Karyam. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/frontend/assets/js/api.js"></script>
+    <script src="/frontend/assets/js/auth.js"></script>
+    <script src="/frontend/assets/js/register.js"></script>
+</body>
+</html>
